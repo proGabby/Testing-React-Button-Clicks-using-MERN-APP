@@ -1,0 +1,184 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: #4CAF50; /* Green background */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Main title */
+  h1 {
+    color: #333;
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0;
+    padding: 20px 0;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #4CAF50;
+    z-index: 1000;
+  }
+  
+  /* Main container - white card */
+  .todo-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 40px; /* Account for fixed title */
+  }
+  
+  /* Input wrapper */
+  .div_wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 10px;
+  }
+  
+  /* Input field */
+  .iptext {
+    flex: 1;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+  
+  .iptext:focus {
+    border-color: #4CAF50;
+  }
+  
+  /* Add button */
+  .img_ip {
+    width: 40px;
+    height: 40px;
+    background-color: #f44336; /* Red background */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border: none;
+  }
+  
+  .img_ip:hover {
+    background-color: #d32f2f;
+  }
+  
+  .img_ip img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1); /* Make icon white */
+  }
+  
+  /* Todo list */
+  #obj_list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  #obj_list li {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  #obj_list li:last-child {
+    border-bottom: none;
+  }
+  
+  /* Checkbox */
+  #obj_list li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+    accent-color: #4CAF50;
+  }
+  
+  /* Delete button */
+  #obj_list li img[alt="img2"],
+  #obj_list li .delete-icon {
+    width: 20px;
+    height: 20px;
+    margin-left: auto;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+  }
+  
+  #obj_list li img[alt="img2"]:hover,
+  #obj_list li .delete-icon:hover {
+    opacity: 1;
+  }
+  
+  /* Completed todo styling */
+  #obj_list li span.completed {
+    text-decoration: line-through;
+    color: #999;
+  }
+  
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin-top: 20px;
+  }
+  
+  /* Loading state */
+  .loading {
+    text-align: center;
+    color: #666;
+    margin: 20px 0;
+  }
+  
+  /* Error state */
+  .error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .retry-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  
+  .retry-button:hover {
+    background-color: #45a049;
+  }
+  
